@@ -1,0 +1,17 @@
+{
+  "request": {
+    "method": "POST",
+    "urlPath": "/api/simulator/merchant/fee",
+    "bodyPatterns": [
+      { "matchesJsonPath": "$.stan" },
+      { "matchesJsonPath": "$.pan" },
+      { "matchesJsonPath": "$.terminalId" },
+      { "matchesJsonPath": "$.amount" }
+    ]
+  },
+  "response": {
+    "status": 200,
+    "headers": { "Content-Type": "application/json" },
+    "jsonBody": { "acquirerFee": 7 }
+  }
+}
